@@ -116,4 +116,7 @@ plt.xlabel("x")
 plt.ylabel("y")
 plt.title(f"Lagrange Interpolation of Data Points")
 plt.legend()
+
 plt.show()
+
+import numpy as np 
